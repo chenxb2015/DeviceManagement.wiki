@@ -1,1 +1,1 @@
-Welcome to the DeviceManagement wiki!
+[android preview](https://github.com/chenxb2015/DeviceManagement/wiki/dm-intro)
